@@ -1,5 +1,7 @@
-# IT Operations Data Analysis & Visualization
+# data-insights-hub
+A Python data analysis project for cleaning, exploring, and visualizing datasets to uncover actionable business insights.
 
+## IT Operations Data Analysis & Visualization
 Analyzes structured IT operational datasets to detect anomalies, trends, and performance patterns. Generates Matplotlib visual reports and written analysis summaries.
 
 ## Features
